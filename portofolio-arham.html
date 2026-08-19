@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Arham Ariffin - Professional Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            800: '#1e293b',
+                            900: '#0f172a',
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    },
+                    boxShadow: {
+                        'glow': '0 10px 30px -10px rgba(217, 119, 6, 0.3)',
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-gold-500 selection:text-white">
+
+    <!-- Header / Navigation -->
+    <header class="fixed top-0 left-0 w-full bg-white/80 backdrop-blur-md z-50 border-b border-slate-200/80 transition-all">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-extrabold text-navy-900 tracking-tight">
+                Arham<span class="text-gold-600">.</span>
+            </a>
+            
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-600">
+                <a href="#about" class="hover:text-gold-600 transition">Tentang</a>
+                <a href="#experience" class="hover:text-gold-600 transition">Pengalaman</a>
+                <a href="#achievements" class="hover:text-gold-600 transition">Capaian</a>
+                <a href="#skills" class="hover:text-gold-600 transition">Keahlian</a>
+                <a href="#contact" class="hover:text-gold-600 transition">Kontak</a>
+            </nav>
+
+            <a href="#contact" class="hidden md:inline-flex items-center gap-2 bg-navy-900 text-white px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-gold-600 transition duration-300 shadow-md hover:shadow-glow">
+                <span>Hubungi Saya</span>
+                <i class="fa-solid fa-arrow-right text-xs"></i>
+            </a>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="menu-btn" class="md:hidden text-navy-900 text-2xl focus:outline-none">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-3">
+            <a href="#about" class="block text-slate-600 font-medium hover:text-gold-600">Tentang</a>
+            <a href="#experience" class="block text-slate-600 font-medium hover:text-gold-600">Pengalaman</a>
+            <a href="#achievements" class="block text-slate-600 font-medium hover:text-gold-600">Capaian</a>
+            <a href="#skills" class="block text-slate-600 font-medium hover:text-gold-600">Keahlian</a>
+            <a href="#contact" class="block text-slate-600 font-medium hover:text-gold-600">Kontak</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center pt-28 pb-16 px-6 bg-gradient-to-b from-slate-100 via-slate-50 to-white relative overflow-hidden">
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-amber-200/40 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute top-1/2 -left-24 w-80 h-80 bg-slate-300/30 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-6xl mx-auto grid md:grid-cols-12 gap-12 items-center relative z-10">
+            <!-- Hero Text -->
+            <div class="md:col-span-7 text-center md:text-left">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 mb-6 text-xs font-bold tracking-wide text-gold-600 uppercase bg-amber-50 border border-amber-200 rounded-full">
+                    <span class="w-2 h-2 rounded-full bg-gold-500 animate-pulse"></span>
+                    Program Empowerment & Data Specialist
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-navy-900 leading-tight mb-6">
+                    Memaksimalkan Dampak Sosial Melalui <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold-600 to-amber-500">Program CSR</span> & Data Analytics.
+                </h1>
+                <p class="text-base sm:text-lg text-slate-600 max-w-xl mx-auto md:mx-0 mb-8 leading-relaxed">
+                    Berpengalaman 3+ tahun mengelola program pemberdayaan masyarakat berbasis dampak nyata, dipadukan dengan keahlian pengolahan data modern.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4">
+                    <a href="#experience" class="w-full sm:w-auto bg-navy-900 text-white px-8 py-3.5 rounded-xl font-semibold hover:bg-gold-600 transition duration-300 shadow-lg hover:shadow-glow text-center">
+                        Jelajahi Portofolio
+                    </a>
+                    <a href="#contact" class="w-full sm:w-auto bg-white text-navy-900 border border-slate-300 px-8 py-3.5 rounded-xl font-semibold hover:bg-slate-100 transition duration-300 text-center">
+                        Konsultasi Program
+                    </a>
+                </div>
+
+                <!-- Stats Bar -->
+                <div class="grid grid-cols-3 gap-4 mt-12 pt-8 border-t border-slate-200 text-center md:text-left">
+                    <div>
+                        <h3 class="text-2xl font-extrabold text-navy-900">3+ Thn</h3>
+                        <p class="text-xs text-slate-500 font-medium">Pengalaman CSR</p>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-extrabold text-navy-900">85.8</h3>
+                        <p class="text-xs text-slate-500 font-medium">Data Science Score</p>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-extrabold text-navy-900">100%</h3>
+                        <p class="text-xs text-slate-500 font-medium">Komitmen Dampak</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Image -->
+            <div class="md:col-span-5 flex justify-center">
+                <div class="relative group">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-gold-500 to-navy-900 rounded-3xl blur opacity-30 group-hover:opacity-60 transition duration-500"></div>
+                    
+                    <div class="relative w-72 sm:w-80 h-[420px] rounded-2xl overflow-hidden border-4 border-white shadow-2xl bg-slate-200">
+                        <img src="DSC04324 Large.jpeg" alt="Muhammad Arham Ariffin" class="w-full h-full object-cover object-top transform group-hover:scale-105 transition duration-500">
+                    </div>
+
+                    <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-xl shadow-xl border border-slate-100 flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-lg bg-amber-100 text-gold-600 flex items-center justify-center text-xl font-bold">
+                            <i class="fa-solid fa-hand-holding-heart"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-400 font-medium">Berfokus Pada</p>
+                            <p class="text-sm font-bold text-navy-900">Empowerment & Data</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 px-6 bg-white">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-extrabold text-navy-900">Tentang Saya</h2>
+                <div class="w-16 h-1 bg-gold-600 mx-auto mt-3 rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-12 gap-12 items-center">
+                <div class="md:col-span-5">
+                    <div class="relative">
+                        <img src="DSC04324 Large.jpeg" alt="Muhammad Arham Ariffin" class="rounded-2xl shadow-lg w-full h-[380px] object-cover object-top border border-slate-100">
+                        <div class="absolute inset-0 rounded-2xl bg-gradient-to-t from-navy-900/60 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-6 left-6 right-6 text-white">
+                            <p class="text-lg font-bold">Muhammad Arham Ariffin</p>
+                            <p class="text-xs text-amber-300">Surabaya, Jawa Timur</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="md:col-span-7 space-y-6 text-slate-600 leading-relaxed">
+                    <p class="text-lg font-semibold text-navy-900">
+                        Memadukan kepedulian sosial dengan pendekatan analisis berbasis data.
+                    </p>
+                    <p>
+                        Saya memiliki pengalaman selama tiga tahun bekerja di lembaga zakat sebagai staf Program dan Empowerment di Jawa Timur. Tanggung jawab utama saya mencakup pembuatan rancangan program untuk donatur, perencanaan distribusi, hingga evaluasi dan supervisi langsung.
+                    </p>
+                    <p>
+                        Berbagai program strategis telah saya tangani, termasuk pembangunan fasilitas air bersih, renovasi infrastruktur keagamaan, distribusi bantuan pokok, serta pemberdayaan ekonomi komunitas.
+                    </p>
+
+                    <div class="pt-4 grid sm:grid-cols-2 gap-4">
+                        <div class="p-4 bg-slate-50 rounded-xl border border-slate-200">
+                            <p class="text-xs text-gold-600 font-bold uppercase">Pendidikan</p>
+                            <p class="font-bold text-navy-900 text-sm mt-1">S1 Ekonomi Syariah</p>
+                            <p class="text-xs text-slate-500">STAI Luqman Al-Hakim (IPK 3.40)</p>
+                        </div>
+                        <div class="p-4 bg-slate-50 rounded-xl border border-slate-200">
+                            <p class="text-xs text-gold-600 font-bold uppercase">Sertifikasi Utama</p>
+                            <p class="font-bold text-navy-900 text-sm mt-1">Data Science Batch 36</p>
+                            <p class="text-xs text-slate-500">Rakamin Academy (Score: 85.8)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-24 px-6 bg-slate-100">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-extrabold text-navy-900">Pengalaman Kerja</h2>
+                <div class="w-16 h-1 bg-gold-600 mx-auto mt-3 rounded-full"></div>
+                <p class="text-slate-600 mt-3">Jejak langkah profesional dalam pengelolaan program pemberdayaan</p>
+            </div>
+
+            <div class="max-w-3xl mx-auto bg-white p-8 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl transition duration-300">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+                    <div>
+                        <h3 class="text-2xl font-bold text-navy-900">Program Empowerment</h3>
+                        <p class="text-base font-semibold text-gold-600">Baitul Maal Hidayatullah - Jawa Timur</p>
+                    </div>
+                    <span class="px-3.5 py-1 text-xs font-bold text-navy-900 bg-slate-100 border border-slate-200 rounded-full w-fit">Jan 2021 - Sekarang</span>
+                </div>
+                
+                <ul class="space-y-3 text-slate-600 text-sm">
+                    <li class="flex items-start gap-2">
+                        <i class="fa-solid fa-check text-gold-600 mt-1 text-xs"></i>
+                        <span>Merancang proposal program berdampak tinggi untuk ditawarkan kepada mitra donatur.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <i class="fa-solid fa-check text-gold-600 mt-1 text-xs"></i>
+                        <span>Menyusun rencana distribusi logistik dan bantuan terukur di wilayah Jawa Timur.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <i class="fa-solid fa-check text-gold-600 mt-1 text-xs"></i>
+                        <span>Supervisi langsung pelaksanaan program lapangan dan penyusunan laporan akuntabel.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW SECTION: Key Program Achievements -->
+    <section id="achievements" class="py-24 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-extrabold text-navy-900">Key Program Achievements</h2>
+                <div class="w-16 h-1 bg-gold-600 mx-auto mt-3 rounded-full"></div>
+                <p class="text-slate-600 mt-3">Capaian utama dan dampak nyata dari program pemberdayaan yang dikelola</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Achievement 1 -->
+                <div class="bg-slate-50 rounded-2xl p-8 border border-slate-200 flex flex-col justify-between hover:-translate-y-1.5 transition duration-300 shadow-sm hover:shadow-md">
+                    <div>
+                        <div class="flex justify-between items-center mb-6">
+                            <span class="text-3xl font-black text-amber-200 tracking-wider">01</span>
+                            <div class="w-12 h-12 bg-amber-100 text-gold-600 rounded-xl flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Beasiswa Santri Full Gratis</h3>
+                        <p class="text-xs font-semibold text-gold-600 uppercase tracking-wide mb-4">Pendidikan & Pembinaan Generasi</p>
+                        <p class="text-sm text-slate-600 mb-6 leading-relaxed">
+                            Terlibat dalam keberhasilan pelaksanaan program beasiswa santri full gratis, yang memberikan akses pendidikan dan pembinaan penuh kepada santri.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-200/80">
+                        <p class="text-xs font-bold text-navy-900 uppercase tracking-wider mb-1">Impact:</p>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Mendukung lahirnya generasi muda yang berakhlak, berilmu, dan memiliki kontribusi nyata dalam membangun bangsa.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Achievement 2 -->
+                <div class="bg-slate-50 rounded-2xl p-8 border border-slate-200 flex flex-col justify-between hover:-translate-y-1.5 transition duration-300 shadow-sm hover:shadow-md">
+                    <div>
+                        <div class="flex justify-between items-center mb-6">
+                            <span class="text-3xl font-black text-amber-200 tracking-wider">02</span>
+                            <div class="w-12 h-12 bg-amber-100 text-gold-600 rounded-xl flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-wheelchair"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Pemberdayaan Ekonomi Disabilitas</h3>
+                        <p class="text-xs font-semibold text-gold-600 uppercase tracking-wide mb-4">Mendorong Kemandirian Ekonomi</p>
+                        <p class="text-sm text-slate-600 mb-6 leading-relaxed">
+                            Terlibat dalam program pemberdayaan ekonomi melalui penyaluran gerobak usaha kepada penyandang disabilitas.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-200/80">
+                        <p class="text-xs font-bold text-navy-900 uppercase tracking-wider mb-1">Impact:</p>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Memberikan sarana usaha sekaligus membuka peluang bagi penerima manfaat untuk meningkatkan kemandirian dan produktivitas ekonomi.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Achievement 3 -->
+                <div class="bg-slate-50 rounded-2xl p-8 border border-slate-200 flex flex-col justify-between hover:-translate-y-1.5 transition duration-300 shadow-sm hover:shadow-md">
+                    <div>
+                        <div class="flex justify-between items-center mb-6">
+                            <span class="text-3xl font-black text-amber-200 tracking-wider">03</span>
+                            <div class="w-12 h-12 bg-amber-100 text-gold-600 rounded-xl flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-faucet-drip"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Sumur Bor di Ratusan Titik</h3>
+                        <p class="text-xs font-semibold text-gold-600 uppercase tracking-wide mb-4">Akses Air Bersih Masyarakat</p>
+                        <p class="text-sm text-slate-600 mb-3 leading-relaxed">
+                            Berhasil mendukung pelaksanaan pembangunan sumur bor di ratusan titik di Jawa Timur.
+                        </p>
+                        
+                        <div class="mb-6">
+                            <p class="text-xs font-bold text-navy-900 uppercase mb-2">Kontribusi:</p>
+                            <ul class="text-xs text-slate-600 space-y-1 pl-4 list-disc">
+                                <li>Pendataan lokasi & kebutuhan</li>
+                                <li>Koordinasi tim & stakeholder</li>
+                                <li>Monitoring pelaksanaan & dokumentasi</li>
+                                <li>Penyusunan laporan program</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="pt-4 border-t border-slate-200/80">
+                        <p class="text-xs font-bold text-navy-900 uppercase tracking-wider mb-1">Impact:</p>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Mendukung masyarakat dan lembaga pendidikan mendapatkan akses air bersih yang lebih layak dan berkelanjutan.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-24 px-6 bg-slate-100">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-extrabold text-navy-900">Keahlian & Spesialisasi</h2>
+                <div class="w-16 h-1 bg-gold-600 mx-auto mt-3 rounded-full"></div>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-3 mb-10">
+                <button onclick="filterSkills('all')" class="tab-btn active px-5 py-2 rounded-full text-sm font-semibold bg-navy-900 text-white transition">Semua</button>
+                <button onclick="filterSkills('csr')" class="tab-btn px-5 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 hover:bg-slate-200 transition">CSR & Management</button>
+                <button onclick="filterSkills('data')" class="tab-btn px-5 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 hover:bg-slate-200 transition">Data Science</button>
+                <button onclick="filterSkills('tools')" class="tab-btn px-5 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 hover:bg-slate-200 transition">Tools & Tech</button>
+            </div>
+
+            <!-- Skills Badges Grid -->
+            <div class="flex flex-wrap justify-center gap-3 max-w-3xl mx-auto" id="skills-container">
+                <!-- CSR -->
+                <span class="skill-badge csr px-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm font-semibold text-navy-900 flex items-center gap-2">
+                    <i class="fa-solid fa-users text-gold-600"></i> CSR Program Management
+                </span>
+                <span class="skill-badge csr px-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm font-semibold text-navy-900 flex items-center gap-2">
+                    <i class="fa-solid fa-comments text-gold-600"></i> Social Communication
+                </span>
+                <span class="skill-badge csr px-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm font-semibold text-navy-900 flex items-center gap-2">
+                    <i class="fa-solid fa-handshake text-gold-600"></i> Stakeholder Coordination
+                </span>
+                <span class="skill-badge csr px-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm font-semibold text-navy-900 flex items-center gap-2">
+                    <i class="fa-solid fa-newspaper text-gold-600"></i> Jurnalistik & Pelaporan
+                </span>
+
+                <!-- Data -->
+                <span class="skill-badge data px-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm font-semibold text-navy-900 flex items-center gap-2">
+                    <i class="fa-solid fa-chart-pie text-navy-900"></i> Data Visualization
+                </span>
+                <span class="skill-badge data px-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm font-semibold text-navy-900 flex items-center gap-2">
+                    <i class="fa-solid fa-filter text-navy-900"></i> Data Cleaning & Analysis
+                </span>
+                <span class="skill-badge data px-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm font-semibold text-navy-900 flex items-center gap-2">
+                    <i class="fa-solid fa-robot text-navy-900"></i> Basic Machine Learning
+                </span>
+
+                <!-- Tools -->
+                <span class="skill-badge tools px-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm font-semibold text-navy-900 flex items-center gap-2">
+                    <i class="fa-solid fa-file-excel text-emerald-600"></i> MS Excel & Office
+                </span>
+                <span class="skill-badge tools px-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm font-semibold text-navy-900 flex items-center gap-2">
+                    <i class="fa-brands fa-google text-blue-500"></i> Google Workspace
+                </span>
+                <span class="skill-badge tools px-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm font-semibold text-navy-900 flex items-center gap-2">
+                    <i class="fa-solid fa-photo-film text-purple-600"></i> Canva & Video Editing
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-6 bg-navy-900 text-white relative">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-extrabold mb-4">Mari Berdiskusi</h2>
+            <p class="text-slate-400 mb-12 max-w-lg mx-auto text-sm sm:text-base">
+                Siap berkontribusi dalam pengelolaan program CSR berbasis data atau proyek pemberdayaan sosial.
+            </p>
+
+            <div class="grid sm:grid-cols-3 gap-6 mb-16">
+                <!-- Email -->
+                <a href="mailto:ariffinarham@gmail.com" class="p-6 bg-navy-800/80 rounded-2xl border border-slate-700/80 hover:border-gold-500 hover:-translate-y-1 transition duration-300">
+                    <div class="w-12 h-12 bg-gold-500/10 text-gold-500 rounded-xl flex items-center justify-center mx-auto mb-4 text-xl">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <p class="text-xs text-slate-400">Email</p>
+                    <p class="text-sm font-semibold mt-1 text-slate-200">ariffinarham@gmail.com</p>
+                </a>
+
+                <!-- Phone -->
+                <a href="https://wa.me/6288996991907" target="_blank" class="p-6 bg-navy-800/80 rounded-2xl border border-slate-700/80 hover:border-gold-500 hover:-translate-y-1 transition duration-300">
+                    <div class="w-12 h-12 bg-gold-500/10 text-gold-500 rounded-xl flex items-center justify-center mx-auto mb-4 text-xl">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <p class="text-xs text-slate-400">WhatsApp</p>
+                    <p class="text-sm font-semibold mt-1 text-slate-200">+62 88996991907</p>
+                </a>
+
+                <!-- LinkedIn -->
+                <a href="https://linkedin.com/in/arhamariffin/" target="_blank" class="p-6 bg-navy-800/80 rounded-2xl border border-slate-700/80 hover:border-gold-500 hover:-translate-y-1 transition duration-300">
+                    <div class="w-12 h-12 bg-gold-500/10 text-gold-500 rounded-xl flex items-center justify-center mx-auto mb-4 text-xl">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </div>
+                    <p class="text-xs text-slate-400">LinkedIn</p>
+                    <p class="text-sm font-semibold mt-1 text-slate-200">arhamariffin</p>
+                </a>
+            </div>
+
+            <div class="pt-8 border-t border-slate-800 text-xs text-slate-500">
+                &copy; 2026 Muhammad Arham Ariffin. Portfolio Website.
+            </div>
+        </div>
+    </section>
+
+    <!-- JavaScript Interaktif -->
+    <script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Skill Filter Functionality
+        function filterSkills(category) {
+            const badges = document.querySelectorAll('.skill-badge');
+            const buttons = document.querySelectorAll('.tab-btn');
+
+            // Update Active Button
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-navy-900', 'text-white');
+                btn.classList.add('bg-white', 'text-slate-600');
+            });
+            event.currentTarget.classList.remove('bg-white', 'text-slate-600');
+            event.currentTarget.classList.add('bg-navy-900', 'text-white');
+
+            // Show/Hide Badges
+            badges.forEach(badge => {
+                if (category === 'all' || badge.classList.contains(category)) {
+                    badge.style.display = 'inline-flex';
+                } else {
+                    badge.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
